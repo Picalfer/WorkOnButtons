@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">не нажимай.</string>
+    <string name="helo_man">Hello man!</string>
+    <string name="toast">Toast</string>
+    <string name="count">count</string>
+    <string name="random">random</string>
+    <string name="random_heading">Это случайное число между 0 и %1d</string>
+</resources>
